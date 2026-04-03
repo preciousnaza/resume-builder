@@ -1,0 +1,36 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+.flex-div{
+  display: flex;
+  justify-content: space-between;
+  margin-inline: 5px;
+}
+
+@media (max-width:740px) {
+  .flex-div{
+    display: block;
+  }
+}
+@media (max-width:434px) {
+  .hero-container h2{
+    font-size: 2rem;
+  }
+  .hero-container p,.navbar-start p{
+    font-size: 1rem;
+  }
+  .navbar-start img{
+    width: 30px;
+    height: 30px;
+  }
+  .navbar-end p{
+    font-size: 0.75rem;
+  }
+}
+
+@media (max-width:399px){
+  .navbar-end p{
+    display: none;
+  }
+}

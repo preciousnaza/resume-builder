@@ -1,0 +1,164 @@
+:root {
+  --primary: #2563eb;
+  --text: #000000;
+  --muted: #475569;
+  --border: #e2e8f0;
+  --bg: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+
+a {
+  color: var(--primary);
+  text-decoration: underline;
+}
+
+.preview-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 0 14px;
+}
+
+.preview-header h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  color: var(--text);
+}
+
+.preview-header span {
+  color: var(--primary);
+  background: #dbeafe;
+  border-radius: 9999px;
+  padding: 0.35rem 0.85rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.preview-box {
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 10px;
+  padding-bottom: 90px;
+  padding-top: 90px;
+  margin-top: px !important;
+}
+
+.preview-main {
+  width: 100%;
+}
+
+.personal-fill {
+  margin-bottom: 22px;
+}
+
+.name-sec h2 {
+  margin: 0;
+  font-size: 2.25rem;
+  line-height: 1.05;
+  color: var(--text);
+}
+
+.name-sec p {
+  margin: 10px 0 0;
+  color: var(--text);
+  font-size: 1rem;
+}
+
+.contact-sec {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  font-size: 1rem;
+}
+
+.flex-opt {
+  display: flex;
+  align-items: center;
+}
+
+.contact-sec p{
+  margin-left: 6px;
+}
+
+.border-bm {
+  display: block;
+  width: 90%;
+  height: 3px;
+  background-color: var(--text);
+  margin-top: 10px;
+  border-radius: 9999px;
+}
+
+.hd {
+  margin-bottom: 3px;
+}
+
+.hd h3 {
+  margin: 0;
+  font-size: 1rem;
+  color: var(--text);
+  text-transform: capitalize;
+}
+
+.experience-bx {
+  margin-bottom: 18px;
+}
+
+.exp-flex{
+  margin-top: 10px;
+}
+
+.project-dt {
+  display: grid;
+  gap: 16px;
+}
+
+.project-item a {
+  display: inline-block;
+  color: var(--primary);
+}
+
+.two-layer {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.first-layer {
+  flex: 1 1 60%;
+  min-width: 260px;
+}
+
+.second-layer {
+  flex: 1 1 30%;
+  min-width: 220px;
+}
+
+.skill-input ul,
+.language-input ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.download {
+  width: 180px;
+  height: 40px;
+}
+
+
+
+@media (max-width:740px) {
+  .live-preview{
+    margin-top: 30px;
+    width: 90%;
+  }
+
+
+}
+
+
